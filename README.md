@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gapps
 
 Gapps is an Security compliance platform that makes it easy to track your progress against various security frameworks.
@@ -193,3 +194,8 @@ And here is how you use the token to authenticate (curl as an example)
 TOKEN="TOKEN HERE"
 curl <gapps-host>/api/v1/tenants -H "token: $TOKEN"
 ```
+=======
+# swatitesting
+just testing a new repository
+modification being done
+>>>>>>> 1040597e26264984b94be75dc65fae9941260e60
