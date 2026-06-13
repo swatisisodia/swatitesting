@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 #Compliance-as-a-code
 
 # By Swati Sisodia
